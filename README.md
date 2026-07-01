@@ -145,12 +145,12 @@ timeline
             : Product Engineer
             : iOS & Web Development
     2019    : redBus (MakeMyTrip)
-            : Android Engineer
+            : Android Engineer (SE)
             : Mobile Development Focus
-    2021    : Tech Lead Promotion
+    2024    : Tech Lead Promotion
             : Leading Android Teams
             : Architecture & Mentorship
-    2024    : AI Integration
+    2026    : AI Integration
             : Developer Productivity Tools
             : RAG & MCP Systems
 ```
